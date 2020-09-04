@@ -1,13 +1,14 @@
 # Download
 You can download the plugin off <a href="https://www.spigotmc.org/resources/xerabungeequeue.83541/">SpigotMC</a> 
-# Support
-<a href="https://discord.gg/KgrrEQr">Xera Discord</a>
+
 # Setup
 Put the plugin your BungeeCord's plugins folder.
 Once you have done this you need to modify your BungeeCord config.yml
+
 # BungeeCord Config for a premium server
 **Make sure to remove cubebuilder_ on the admin group and replace it with your username!**
-```listeners:
+```yaml
+listeners:
 - query_port: 25577
   motd: '&1Another Bungee server'
   tab_list: GLOBAL_PING
@@ -65,7 +66,7 @@ servers:
 ```
 # BungeeCord config for a cracked server
 **Make sure to remove cubebuilder_ on the admin group and replace it with your username!**
-```
+```yaml
 listeners:
 - query_port: 25577
   motd: '&1Another Bungee server'
@@ -128,7 +129,7 @@ servers:
 ```
 Now your BungeeCord is successfully configured.
 Now we need to edit the XeraBungeeQueue Config. If your server is cracked make sure to enable the authserver from ```false``` to ```true```
-```
+```yaml
 # XeraBungeeQueue V1.0.0
 # Make the main server the default one you login to
 # READ ME: all colours are orange by default just add & and colour
