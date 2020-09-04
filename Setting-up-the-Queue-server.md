@@ -9,6 +9,8 @@ Anticheat: <a href="https://www.spigotmc.org/resources/nocheatplus.26/">NoCheatP
 1GB or 2GB is good enough depending how much players your server has.
 # Playable Queue Server
 A playable queue is not recommended as this causes issues and may make your server lag or have high CPU usage and possibly make the queue crash. We will not provide support if you make a "playable queue server" since this causes too much issues. We strongly recommend you to use XeraBungeeQueue to force people to the end and hide all players.
+# Premade empty end world
+We will soon provide an empty end world for your Queue server that has no Ender Dragon or the End Island and this will stop most lag issues with your queue.
 # XeraBungeeQueue Config for your Spigot/Paper server.
 ```YAML
 # XeraBungeeQueue V1.0.0
