@@ -5,6 +5,6 @@ Note: These commands do not work on the Queue server.
 <br>
 ```/xbq reload``` Reload the config.
 <br>
-```/lbq version``` Shows you which version of XeraBungeeQueue you are running.
+```/xbq version``` Shows you which version of XeraBungeeQueue you are running.
 <br>
-```/lbq stats``` Shows how much people are in priority and basic queue.
+```/xbq stats``` Shows how much people are in priority and basic queue.
