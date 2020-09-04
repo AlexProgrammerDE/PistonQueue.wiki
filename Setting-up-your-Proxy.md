@@ -4,7 +4,10 @@ You can download the plugin off <a href="https://www.spigotmc.org/resources/xera
 # Setup
 Put the plugin your BungeeCord's plugins folder.
 Once you have done this you need to modify your BungeeCord config.yml
+# Recommended plugins for your Queue Server.
+A permission plugin like<a href="https://github.com/PEXPlugins/PermissionsEx">PermissionsEx</a> or <a href="https://www.spigotmc.org/resources/luckperms.28140/">LuckPerms</a>.
 
+Anticheat: <a href="https://www.spigotmc.org/resources/nocheatplus.26/">NoCheatPlus</a>
 # BungeeCord Config for a premium server
 **Make sure to remove cubebuilder_ on the admin group and replace it with your username!**
 ```yaml
