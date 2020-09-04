@@ -5,7 +5,7 @@ Put the plugin your BungeeCord's plugins folder.
 Once you have done this you need to modify your BungeeCord config.yml
 # BungeeCord Config for a premium server
 **Make sure to remove cubebuilder_ on the admin group and replace it with your username!**
-`listeners:
+```listeners:
 - query_port: 25577
   motd: '&1Another Bungee server'
   tab_list: GLOBAL_PING
@@ -60,9 +60,10 @@ servers:
     address: 127.0.0.1:25566
     restricted: true
 
-`
+```
 # BungeeCord config for a cracked server
 **Make sure to remove cubebuilder_ on the admin group and replace it with your username!**
+```
 listeners:
 - query_port: 25577
   motd: '&1Another Bungee server'
@@ -122,5 +123,6 @@ servers:
     motd: queuue
     address: 127.0.0.1:25553
     restricted: true
+```
 
 
