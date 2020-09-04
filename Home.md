@@ -12,4 +12,5 @@ Queue position on the hotbar.
 The Tablist
 ![](https://media.discordapp.net/attachments/561631290382876686/751536501405384895/unknown.png)
 <br>
+#Support
 [Xera Discord](https://discord.gg/KgrrEQr)
