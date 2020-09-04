@@ -1,5 +1,6 @@
 # Commands
 Note: These commands do not work on the Queue server.
+<br>
 ```/xbq help``` Shows the Help Menu
 <br>
 ```/xbq reload``` Reload the config.
