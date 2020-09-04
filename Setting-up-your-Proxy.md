@@ -1,5 +1,7 @@
 # Download
 You can download the plugin off <a href="https://www.spigotmc.org/resources/xerabungeequeue.83541/">SpigotMC</a> 
+# Support
+<a href="https://discord.gg/KgrrEQr">Xera Discord</a>
 # Setup
 Put the plugin your BungeeCord's plugins folder.
 Once you have done this you need to modify your BungeeCord config.yml
@@ -232,5 +234,7 @@ FOOTERPRIORITY:
   - "These are the only official YOURSERVER websites and contacts"
  - ""
 ``` 
-Congrats! You have configured XeraBungeeQueue for your Proxy server. Now we need to configure your queue server/
+Congrats! You have configured XeraBungeeQueue for your Proxy server. Now we need to configure your <a href="https://github.com/XeraPlugins/XeraBungeeQueue/wiki/Setting-up-the-Queue-server">Queue server</a>
+
+
 
