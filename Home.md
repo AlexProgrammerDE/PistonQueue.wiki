@@ -1,4 +1,9 @@
-Welcome to the XeraBungeeQueue wiki!
-
-# Support
+# Welcome to the XeraBungeeQueue wiki!
+XeraBungeeQueue is a Queue plugin that is based off <a href="https://github.com/XeraPlugins/LeeesBungeeQueue">LeeesBungeeQueue</a> but since LeeesBungeeQueue was designed more for the server 6b6t.org a separate plugin (XeraBungeeQueue) was created that was designed for everyone.
+XeraBungeeQueue is designed to work like the popular Minecraft server 2b2t.org and this plugin is based off that server but with more features and is not as buggy like 2b2t's actual queue system. This plugin is aimed more towards anarchy servers but you can use it for a survival server aswell. Please note that you cannot use XeraBungeeQueue for a hub server at the moment. This is designed more for survival servers or servers that have one world and cannot split up like a Minecraft Server Network.
+<br>
+Please note this plugin was not created by developers of 2b2t.org and we do not own 2b2t.org we are simply making a queue plugin for anarchy servers and survival servers.
+# Picture of XeraBungeeQueue on the server l2x9.org
+![](https://cdn.discordapp.com/attachments/561631290382876686/751535625143844964/unknown.png)
+<br>
 [Xera Discord](https://discord.gg/KgrrEQr)
