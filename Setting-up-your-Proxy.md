@@ -232,5 +232,5 @@ FOOTERPRIORITY:
   - "These are the only official YOURSERVER websites and contacts"
  - ""
 ``` 
-Congrats! You have configured XeraBungeeQueue and it now ready for your server.
+Congrats! You have configured XeraBungeeQueue for your Proxy server. Now we need to configure your queue server/
 
