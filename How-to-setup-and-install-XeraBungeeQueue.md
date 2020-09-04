@@ -125,7 +125,7 @@ servers:
     restricted: true
 ```
 Now your BungeeCord is successfully configured.
-Now we need to edit the XeraBungeeQueue Config. If your server is cracked make sure to enable the authserver from ```false`` to ```true```
+Now we need to edit the XeraBungeeQueue Config. If your server is cracked make sure to enable the authserver from ```false``` to ```true```
 ```
 # XeraBungeeQueue V1.0.0
 # Make the main server the default one you login to
