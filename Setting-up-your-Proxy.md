@@ -249,6 +249,8 @@ FOOTERPRIORITY:
  - ""
 ``` 
 </details>
+
+# Queue Server Setup
 Congrats! You have configured XeraBungeeQueue for your Proxy server. Now we need to setup your <a href="https://github.com/XeraPlugins/XeraBungeeQueue/wiki/Setting-up-the-Queue-server">Queue server</a>
 
 
