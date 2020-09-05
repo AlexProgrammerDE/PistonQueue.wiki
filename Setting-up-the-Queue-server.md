@@ -3,7 +3,7 @@ You need to download XeraBungeeQueue and put it on your Spigot/Paper server **RE
 
 # Recommended plugins for your Queue Server.
 A permission plugin like [PermissionsEx](https://github.com/PEXPlugins/PermissionsEx) or [LuckPerms](https://github.com/lucko/LuckPerms) This is so you 
-If you have operator status you can override the queue movement and restrictions with the permissions queue.admin
+if you have operator status you can override the queue movement and restrictions with the permissions queue.admin
 can give players priority queue permissions.
 
 Anticheat: [NoCheatPlus](https://www.spigotmc.org/resources/nocheatplus.26/) (Because the players might try to exploit the server while waiting in queue)
