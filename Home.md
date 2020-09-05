@@ -5,12 +5,12 @@ XeraBungeeQueue is designed to work like the popular Minecraft server 2b2t.org a
 <br>
 Please note this plugin was not created by developers of 2b2t.org and we do not own 2b2t.org we are simply making a queue plugin for anarchy servers and survival servers.
 # Gallery
-Queue position in chat.
+## Queue position in chat.
 ![](https://www.6b6t.org/queue1.png)
-Queue position on the hotbar.
+## Queue position on the hotbar.
 ![](https://www.6b6t.org/queue2.png)
-The Tablist
+## The Tablist
 ![](https://media.discordapp.net/attachments/561631290382876686/751536501405384895/unknown.png)
 <br>
 # Support
-[Xera Discord](https://discord.gg/KgrrEQr)
+[![Xera Discord](https://github.com/AlexProgrammerDE/AlexProgrammerDE.github.io/raw/master/discord.png)](https://discord.gg/KgrrEQr)
