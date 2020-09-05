@@ -5,9 +5,6 @@ You can download the plugin off [SpigotMC](https://www.spigotmc.org/resources/xe
 Put the plugin your BungeeCord's plugins folder.
 Once you have done this you need to modify your BungeeCord config.yml
 
-# Recommended plugins for your Queue Server.
-A permission plugin like [PermissionsEx](https://github.com/PEXPlugins/PermissionsEx) or [LuckPerms](https://github.com/lucko/LuckPerms)This is so you can give players priority queue permissions.
-
 # BungeeCord Config for a premium server
 **Make sure to remove cubebuilder_ on the admin group and replace it with your username!**
 <details>
