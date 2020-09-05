@@ -2,10 +2,10 @@
 You can download the plugin off [SpigotMC](https://www.spigotmc.org/resources/xerabungeequeue.83541/)
 
 # Setup
-Put the plugin your BungeeCord's plugins folder.
+Put the plugin jar your BungeeCord's plugins folder.
 Once you have done this you need to modify your BungeeCord config.yml
 
-# BungeeCord Config for a premium server
+## BungeeCord Config for a premium server
 <details>
   <summary>Bungee Premium Config</summary>
 
@@ -133,6 +133,7 @@ Once you have done this you need to modify your BungeeCord config.yml
   ```
 </details>
 
+## Set up the config
 Now your BungeeCord is successfully configured.
 Now we need to edit the XeraBungeeQueue Config. If your server is cracked make sure to enable the authserver from ```false``` to ```true```
 <details>
