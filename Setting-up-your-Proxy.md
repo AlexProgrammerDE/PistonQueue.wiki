@@ -6,7 +6,6 @@ Put the plugin your BungeeCord's plugins folder.
 Once you have done this you need to modify your BungeeCord config.yml
 
 # BungeeCord Config for a premium server
-**Make sure to remove cubebuilder_ on the admin group and replace it with your username!**
 <details>
   <summary>Bungee Premium Config</summary>
 
@@ -18,7 +17,7 @@ Once you have done this you need to modify your BungeeCord config.yml
     query_enabled: true
     proxy_protocol: false
     forced_hosts:
-      example.com: main
+      example.com: pvp
     ping_passthrough: false
     priorities:
     - main
@@ -68,8 +67,7 @@ Once you have done this you need to modify your BungeeCord config.yml
   ```
 </details>
 
-# BungeeCord config for a cracked server
-**Make sure to remove cubebuilder_ on the admin group and replace it with your username!**
+## BungeeCord config for a cracked server
 <details>
   <summary>Bungee Cracked Config</summary>
 
@@ -81,8 +79,7 @@ Once you have done this you need to modify your BungeeCord config.yml
     query_enabled: true
     proxy_protocol: false
     forced_hosts:
-      pvp.5b5t.ga: pvp
-      5b5tpvp.cf: pvp
+      example.com: pvp
     ping_passthrough: false
     priorities:
     - auth
@@ -110,7 +107,7 @@ Once you have done this you need to modify your BungeeCord config.yml
   player_limit: -1
   ip_forward: true
   groups:
-    cubebuilder_:
+    md_5:
     - admin
   remote_ping_timeout: 5000
   connection_throttle: 4000
@@ -125,7 +122,7 @@ Once you have done this you need to modify your BungeeCord config.yml
       motd: d
       address: 127.0.0.1:25569
       restricted: true
-    5b5t:
+    main:
       motd: '&1Just another Waterfall - Forced Host'
       address: 127.0.0.1:25560
       restricted: true
