@@ -1,5 +1,5 @@
 # Commands
-Note: These commands do not work on the Queue server.
+Note: These commands ONLY work when connected through the proxy!
 <br>
 ```/xbq help``` Shows the Help Menu
 <br>
