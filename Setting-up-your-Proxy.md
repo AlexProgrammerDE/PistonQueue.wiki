@@ -61,7 +61,7 @@ Once you have done this you need to modify your BungeeCord config.yml
       address: 127.0.0.1:25565
       restricted: true
     queue:
-      motd: queue
+      motd: '&1Just another Waterfall - Forced Host'
       address: 127.0.0.1:25566
       restricted: true
   ```
@@ -119,7 +119,7 @@ Once you have done this you need to modify your BungeeCord config.yml
   - disabledcommandhere
   servers:
     auth:
-      motd: d
+      motd: '&1Just another Waterfall - Forced Host'
       address: 127.0.0.1:25569
       restricted: true
     main:
@@ -127,7 +127,7 @@ Once you have done this you need to modify your BungeeCord config.yml
       address: 127.0.0.1:25560
       restricted: true
     queue:
-      motd: queuue
+      motd: '&1Just another Waterfall - Forced Host'
       address: 127.0.0.1:25553
       restricted: true
   ```
