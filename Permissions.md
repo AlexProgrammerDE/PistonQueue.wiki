@@ -8,4 +8,4 @@
 # Bukkit
 | Node        | default |
 |-------------|---------|
-| queue.admin | op      |
+| queue.admin | Override queue movement and restrictions.|
