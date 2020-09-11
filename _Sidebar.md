@@ -1,3 +1,5 @@
-Discord:
-
-[![Xera Discord](https://github.com/AlexProgrammerDE/AlexProgrammerDE.github.io/raw/master/discord.png)](https://discord.gg/KgrrEQr)
+* [Home](https://github.com/XeraPlugins/XeraBungeeQueue/wiki)
+* [Commands](https://github.com/XeraPlugins/XeraBungeeQueue/wiki/Commands)
+* [Permissions](https://github.com/XeraPlugins/XeraBungeeQueue/wiki/Permissions)
+* [Queue server](https://github.com/XeraPlugins/XeraBungeeQueue/wiki/Setting-up-the-Queue-server)
+* [Proxy](https://github.com/XeraPlugins/XeraBungeeQueue/wiki/Setting-up-your-Proxy)
