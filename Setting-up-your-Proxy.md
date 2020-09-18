@@ -136,7 +136,7 @@ Once you have done this you need to modify your BungeeCord config.yml
 ## Set up the config
 Now your BungeeCord is successfully configured.
 Now we need to edit the XeraBungeeQueue Config. If your server is cracked make sure to enable the authserver from ```false``` to ```true```
-## AuthFirst Feature (Experimental)
+#### AuthFirst Feature (Experimental)
 You can now have your authserver to go first. **Please note that this feature is still experimental and buggy.** 
 <details>
   <summary>XeraBungeeQueue Config</summary>
