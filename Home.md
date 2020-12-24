@@ -15,10 +15,10 @@ Our discord support server:
 
 ## Gallery
 ### Queue position in chat
-![](https://www.6b6t.org/queue1.png)
+![](https://www.6b6t.co/queue1.png)
 
 ### Queue position in hotbar
-![](https://www.6b6t.org/queue2.png)
+![](https://www.6b6t.co/queue2.png)
 
 ### Tablist
 ![](https://media.discordapp.net/attachments/561631290382876686/751536501405384895/unknown.png)
