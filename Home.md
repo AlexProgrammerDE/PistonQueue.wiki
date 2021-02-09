@@ -11,7 +11,7 @@ We recommend to start setting up the plugin with the Proxy: https://github.com/A
 ## Support
 Our discord support server:
 
-[![Xera Discord](https://github.com/AlexProgrammerDE/AlexProgrammerDE.github.io/raw/master/discord.png)](https://discord.gg/KgrrEQr)
+[![PistonDev Discord](https://github.com/AlexProgrammerDE/AlexProgrammerDE.github.io/raw/master/discord.png)](https://discord.gg/CDrcxzH)
 
 ## Gallery
 ### Queue position in chat
