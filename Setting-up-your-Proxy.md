@@ -1,5 +1,5 @@
 # Download
-You can download the plugin off [SpigotMC](https://www.spigotmc.org/resources/xerabungeequeue.83541/)
+You can download the plugin off [SpigotMC](https://www.spigotmc.org/resources/83541/)
 
 # Setup
 Put the plugin jar your BungeeCord's plugins folder.
@@ -135,14 +135,14 @@ Once you have done this you need to modify your BungeeCord config.yml
 
 ## Set up the config
 Now your BungeeCord is successfully configured.
-Now we need to edit the XeraBungeeQueue Config. If your server is cracked make sure to enable the authserver from ```false``` to ```true```
+Now we need to edit the PistonQueue Config. If your server is cracked make sure to enable the authserver from ```false``` to ```true```
 #### AuthFirst Feature (Experimental)
 You can now have your authserver to go first. **Please note that this feature is still experimental and buggy.** 
 <details>
-  <summary>XeraBungeeQueue Config</summary>
+  <summary>PistonQueue Config</summary>
 
 ```yaml
-# XeraBungeeQueue V1.0.0
+# PistonQueue V1.0.0
 # Make the main server the default one you login to
 # READ ME: all colours are orange by default just add & and colour
 # to change the colours to your liking
@@ -250,7 +250,7 @@ FOOTERPRIORITY:
 </details>
 
 # Queue Server Setup
-Congrats! You have configured XeraBungeeQueue for your Proxy. Now we need to setup your [Queue server](https://github.com/XeraPlugins/XeraBungeeQueue/wiki/Setting-up-the-Queue-server)
+Congrats! You have configured PistonQueue for your Proxy. Now we need to set up your [Queue server](https://github.com/AlexProgrammerDE/PistonQueue/wiki/Setting-up-the-Queue-server)
 
 
 
