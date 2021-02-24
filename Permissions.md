@@ -3,7 +3,7 @@
 |----------------|---------|----------------------------|
 | queue.override | none    | Bypass the queue           |
 | queue.priority | none    | Get faster into the server |
-| queue.admin    | none    | Let's the admin skip the queue |
+| queue.admin    | none    | Lets the admin skip the queue |
 
 # Bukkit
 | Node        | default |
