@@ -17,14 +17,11 @@ Our discord support server:
 ### Tablist
 ![](https://media.discordapp.net/attachments/561631290382876686/751536501405384895/unknown.png)
 
-### Server ping information and a custom protocol
-![Server ping with version](https://cdn.discordapp.com/attachments/722198099132678148/751842799682453606/unknown.png)
-
-### Custom Kick Messages
-For example the "You have lost connection to the server" message you see on the server 2b2t.org.
+### Server list queue information
+![Server ping with version](https://github.com/AlexProgrammerDE/PistonQueue/raw/main/images/players.png)
 
 ### Custom Server Offline Messages 
 Instead of showing an error saying the server is down you can customize this message to whatever message you want.
 
 ### Auth server support
-Auth server support for cracked (offline mode: false) servers. (This is causes some security issues for example: The queue goes first then auth and main.).
+Auth server support for cracked (offline mode: false) servers.
