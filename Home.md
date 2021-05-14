@@ -11,15 +11,9 @@ We recommend to start setting up the plugin with the Proxy: https://github.com/A
 ## Support
 Our discord support server:
 
-[![PistonDev Discord](https://github.com/AlexProgrammerDE/AlexProgrammerDE.github.io/raw/master/discord.png)](https://discord.gg/CDrcxzH)
+[![PistonDev Discord](https://discord.com/api/guilds/739784741124833301/widget.png?style=banner2)](https://discord.gg/CDrcxzH)
 
 ## Gallery
-### Queue position in chat
-![](https://www.6b6t.co/queue1.png)
-
-### Queue position in hotbar
-![](https://www.6b6t.co/queue2.png)
-
 ### Tablist
 ![](https://media.discordapp.net/attachments/561631290382876686/751536501405384895/unknown.png)
 
