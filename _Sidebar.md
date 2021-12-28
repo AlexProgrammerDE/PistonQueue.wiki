@@ -1,5 +1,5 @@
 * [Home](https://github.com/AlexProgrammerDE/PistonQueue/wiki)
 * [Commands](https://github.com/AlexProgrammerDE/PistonQueue/wiki/Commands)
 * [Permissions](https://github.com/AlexProgrammerDE/PistonQueue/wiki/Permissions)
-* [Queue server](https://github.com/AlexProgrammerDE/PistonQueue/wiki/Setting-up-the-Queue-server)
 * [Proxy setup](https://github.com/AlexProgrammerDE/PistonQueue/wiki/Setting-up-your-Proxy)
+* [Queue server](https://github.com/AlexProgrammerDE/PistonQueue/wiki/Setting-up-the-Queue-server)
