@@ -1,9 +1,9 @@
 # PistonQueue Wiki
 ## Info
-PistonQueue is a Queue plugin that is based off [LeeesBungeeQueue](https://github.com/XeraPlugins/LeeesBungeeQueue), but since LeeesBungeeQueue was designed more for the server 6b6t.org a separate plugin (PistonQueue) was created that was designed for everyone.
-PistonQueue is designed to work like the popular Minecraft server 2b2t.org and this plugin is based off that server but with more features and is not as buggy as 2b2t's actual queue system. This plugin is aimed more towards anarchy servers, but you can use it for a survival server as well. Please note that you cannot use PistonQueue for a hub server at the moment. This is designed more for survival servers or servers that have one world and cannot split up like a Minecraft Server Network.
+PistonQueue is a basic and easy to use queue plugin designed for anarchy and survival servers. This plugin is a fork of [LeeesBungeeQueue](https://github.com/XeraPlugins/LeeesBungeeQueue), which is very custom and does lack many features. This fork aims at providing more features and a more stable queue system.
+Please note that you cannot use PistonQueue for a hub server at the moment. This is designed more for survival servers or servers that have one world and cannot split up like a Minecraft Server Network.
 
-Please note this plugin was not created by developers of 2b2t.org, and we do not own 2b2t.org we are simply making a queue plugin for anarchy servers and survival servers.
+Please note this plugin was **not** created by developers of 2b2t.org, and we do not own 2b2t.org we are simply making a queue plugin for anarchy servers and survival servers.
 
 ## Setup
 We recommend to start setting up the plugin with the Proxy: https://github.com/AlexProgrammerDE/PistonQueue/wiki/Setting-up-your-Proxy 
@@ -19,9 +19,3 @@ Our discord support server:
 
 ### Server list queue information
 ![Server ping with version](https://github.com/AlexProgrammerDE/PistonQueue/raw/main/images/players.png)
-
-### Custom Server Offline Messages 
-Instead of showing an error saying the server is down you can customize this message to whatever message you want.
-
-### Auth server support
-Auth server support for cracked (offline mode: false) servers.
