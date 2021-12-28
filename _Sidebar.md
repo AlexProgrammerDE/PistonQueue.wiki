@@ -3,3 +3,4 @@
 * [Permissions](https://github.com/AlexProgrammerDE/PistonQueue/wiki/Permissions)
 * [Proxy setup](https://github.com/AlexProgrammerDE/PistonQueue/wiki/Setting-up-your-Proxy)
 * [Queue server](https://github.com/AlexProgrammerDE/PistonQueue/wiki/Setting-up-the-Queue-server)
+* [FAQ](https://github.com/AlexProgrammerDE/PistonQueue/wiki/FAQ)
