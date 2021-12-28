@@ -2,7 +2,7 @@
 You can download the plugin off [SpigotMC](https://www.spigotmc.org/resources/83541/).
 
 # Setup
-Put the plugin jar in your BungeeCord plugins folder.
+Put the plugin JAR file in your BungeeCord plugins folder.
 Once you have done this, you need to modify your BungeeCord config.yml.
 
 ## BungeeCord Config for a premium server
