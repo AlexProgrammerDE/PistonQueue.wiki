@@ -5,7 +5,7 @@ You can download the plugin off [SpigotMC](https://www.spigotmc.org/resources/83
 Put the plugin JAR file in your BungeeCord plugins folder.
 Once you have done this, you need to modify your BungeeCord config.yml.
 
-## BungeeCord Config for a premium server
+## BungeeCord config for a premium server
 <details>
   <summary>BungeeCord premium config</summary>
 
@@ -79,10 +79,12 @@ Now we need to edit the PistonQueue config. If your server is cracked, make sure
 
 #### Auth first feature (experimental)
 You can now have your auth server to go first. **Please note that this feature is still experimental and buggy.** 
+You activate it by setting `AUTHFIRST` from `false` to `true`. Your auth server needs to send your players after the login to the **queue server**. PistonQueue will then manually reroute the players to the main server if the queue is not full, or keep them in the queue server if it is full.
 
+#### Default config
 You can find the default config here: [click here](https://github.com/AlexProgrammerDE/PistonQueue/blob/main/src/main/resources/proxyconfig.yml)
 
-# Queue Server Setup
+# Queue server setup
 Congrats! You have configured PistonQueue for your proxy. Now we need to set up your [Queue server](https://github.com/AlexProgrammerDE/PistonQueue/wiki/Setting-up-the-Queue-server).
 
 
