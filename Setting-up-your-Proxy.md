@@ -3,11 +3,11 @@ You can download the plugin off [SpigotMC](https://www.spigotmc.org/resources/83
 
 # Setup
 Put the plugin jar in your BungeeCord plugins folder.
-Once you have done this, you need to modify your BungeeCord config.yml
+Once you have done this, you need to modify your BungeeCord config.yml.
 
 ## BungeeCord Config for a premium server
 <details>
-  <summary>BungeeCord Premium Config</summary>
+  <summary>BungeeCord premium config</summary>
 
   ```yaml
   listeners:
@@ -39,7 +39,7 @@ Once you have done this, you need to modify your BungeeCord config.yml
 
 ## BungeeCord config for a cracked server
 <details>
-  <summary>BungeeCord Cracked Config</summary>
+  <summary>BungeeCord cracked config</summary>
 
   ```yaml
   listeners:
@@ -75,15 +75,15 @@ Once you have done this, you need to modify your BungeeCord config.yml
 
 ## Set up the config
 Now your BungeeCord proxy is successfully configured.
-Now we need to edit the PistonQueue config. If your server is cracked, make sure to enable the auth server by settings `false` to `true`
+Now we need to edit the PistonQueue config. If your server is cracked, make sure to enable the auth server by setting `ENABLEAUTHSERVER` from `false` to `true`.
 
-#### Auth first feature (Experimental)
+#### Auth first feature (experimental)
 You can now have your auth server to go first. **Please note that this feature is still experimental and buggy.** 
 
 You can find the default config here: [click here](https://github.com/AlexProgrammerDE/PistonQueue/blob/main/src/main/resources/proxyconfig.yml)
 
 # Queue Server Setup
-Congrats! You have configured PistonQueue for your Proxy. Now we need to set up your [Queue server](https://github.com/AlexProgrammerDE/PistonQueue/wiki/Setting-up-the-Queue-server)
+Congrats! You have configured PistonQueue for your proxy. Now we need to set up your [Queue server](https://github.com/AlexProgrammerDE/PistonQueue/wiki/Setting-up-the-Queue-server).
 
 
 
