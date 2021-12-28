@@ -1,7 +1,7 @@
 # Frequently asked questions
 
 ## Server not set up?
-You may have encountered errors like `Main Server "main" not set up!!!`, `Queue Server "queue" not set up!!!` or `Main server not configured properly!!!` 
+You may have encountered errors like `Main Server "main" not set up!!!`, `Queue Server "queue" not set up!!!` or `Auth Server "auth" not set up!!!` 
 
 They mean your BungeeCord/Velocity config file is missing servers required for PistonQueue to function properly. PistonQueue requires servers to be set up to route players to them.
 
