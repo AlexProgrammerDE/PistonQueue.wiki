@@ -27,4 +27,4 @@ Full example for Velocity:
         main = "127.0.0.1:<replace me>"
         queue = "127.0.0.1:<replace me>"
 ```
-You may want to follow the {proxy installation guide](https://github.com/AlexProgrammerDE/PistonQueue/wiki/Setting-up-your-Proxy), as you may encounter other issues if not set up properly.
+You may want to follow the [proxy installation guide](https://github.com/AlexProgrammerDE/PistonQueue/wiki/Setting-up-your-Proxy), as you may encounter other issues if not set up properly.
