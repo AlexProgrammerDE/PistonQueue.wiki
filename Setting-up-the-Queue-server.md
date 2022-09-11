@@ -14,4 +14,4 @@ Anticheat: [NoCheatPlus](https://www.spigotmc.org/resources/nocheatplus.26/) (Be
 A playable queue is not recommended as this causes issues and may make your server lag or have high CPU usage and possibly make the queue crash. We will not provide support if you make a "playable queue server" since this causes too many issues. We strongly recommend you to use PistonQueue to force people to the end and hide all players.
 
 ## PistonQueue spigot/paper config
-The PistonQueue default config for spigot/paper servers can be found here: [click me](https://github.com/AlexProgrammerDE/PistonQueue/blob/main/src/main/resources/config.yml)
+The PistonQueue default config for spigot/paper servers can be found on [GitHub](https://github.com/AlexProgrammerDE/PistonQueue/blob/main/src/main/resources/config.yml).
