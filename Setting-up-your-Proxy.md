@@ -79,7 +79,7 @@ Now we need to edit the PistonQueue config. If your server is cracked, make sure
 
 #### Auth first feature (experimental)
 You can now have your auth server to go first. **Please note that this feature is still experimental and buggy.** 
-You activate it by setting `AUTHFIRST` from `false` to `true`. Your auth server needs to send your players after the login to the **queue server**. PistonQueue will then manually reroute the players to the main server if the queue is not full, or keep them in the queue server if it is full.
+You activate it by setting `AUTHFIRST` from `false` to `true`. Your auth server needs to send your players after the login to the **main server**. Everything should work normally after that.
 
 #### Default config
 You can find the default config here: [click here](https://github.com/AlexProgrammerDE/PistonQueue/blob/main/src/main/resources/proxyconfig.yml)
