@@ -1,5 +1,7 @@
 # Download
-You can download the plugin off [SpigotMC](https://www.spigotmc.org/resources/83541/).
+You can download the latest version of the plugin here
+[SpigotMC](https://www.spigotmc.org/resources/83541/).
+[GitHub](https://github.com/AlexProgrammerDE/PistonQueue/releases/)
 
 # Setup
 Put the plugin JAR file in your BungeeCord plugins folder.
