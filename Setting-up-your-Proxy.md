@@ -1,5 +1,5 @@
 # Download
-You can download the latest version of the plugin here\
+You can download the latest version of the plugin at the links below\
 [SpigotMC](https://www.spigotmc.org/resources/83541/)\
 [GitHub](https://github.com/AlexProgrammerDE/PistonQueue/releases/)
 
