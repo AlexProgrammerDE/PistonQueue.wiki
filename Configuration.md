@@ -22,6 +22,10 @@ sourceServer: "lobby"
 
 # Force players to the target server even if they try to connect elsewhere
 forceTargetServer: false
+
+# Load balancing strategy for multiple queue servers (see Queue Groups)
+# Options: ROUND_ROBIN, LEAST_PLAYERS, RANDOM
+queueLoadBalancing: "LEAST_PLAYERS"
 ```
 
 ### Queue Behavior
@@ -190,7 +194,9 @@ Queue groups allow routing different queue types to different servers. This is a
 ```yaml
 queueGroups:
   default:
-    queueServer: ""           # Empty = use global queueServer
+    queueServers:             # List of queue servers (for load balancing)
+      - "queue1"
+      - "queue2"
     targetServers:
       - "main"
     sourceServers:
@@ -201,6 +207,39 @@ queueGroups:
       - "VETERAN"
     defaultGroup: true        # Is this the default group?
 ```
+
+### Multiple Queue Servers
+
+PistonQueue supports multiple queue servers per queue group for load balancing. This is useful for large networks where a single queue server might become overloaded.
+
+**Configuration:**
+
+```yaml
+# Global load balancing strategy
+queueLoadBalancing: "LEAST_PLAYERS"
+
+queueGroups:
+  default:
+    queueServers:
+      - "queue1"
+      - "queue2"
+      - "queue3"
+    # ... other settings
+```
+
+**Load Balancing Strategies:**
+
+| Strategy | Description |
+|----------|-------------|
+| `LEAST_PLAYERS` | Sends players to the queue server with the fewest players (default) |
+| `ROUND_ROBIN` | Distributes players evenly across all queue servers in order |
+| `RANDOM` | Randomly selects a queue server |
+
+**Notes:**
+- All queue servers in a group share the same queue position (players don't move between queue servers)
+- XP sounds are sent to all queue servers that have players
+- If a queue server goes offline, players are automatically distributed to remaining servers
+- The `queueServer` setting (singular) is still supported for backwards compatibility and will be converted to a single-item list
 
 ---
 
@@ -386,5 +425,37 @@ queueTypes:
   REGULAR:
     order: 2
     slots: 150
+    permission: "default"
+```
+
+### High-Capacity Network with Multiple Queue Servers
+
+```yaml
+serverName: "&62b2t Clone"
+targetServer: "main"
+alwaysQueue: true
+queueLoadBalancing: "LEAST_PLAYERS"
+
+queueGroups:
+  default:
+    queueServers:
+      - "queue1"
+      - "queue2"
+      - "queue3"
+    targetServers:
+      - "main"
+    queueTypes:
+      - "PRIORITY"
+      - "REGULAR"
+    defaultGroup: true
+
+queueTypes:
+  PRIORITY:
+    order: 1
+    slots: 200
+    permission: "queue.priority"
+  REGULAR:
+    order: 2
+    slots: 800
     permission: "default"
 ```
