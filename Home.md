@@ -1,21 +1,47 @@
-# PistonQueue Wiki
-## Info
-PistonQueue is a basic and easy to use queue plugin designed for anarchy and survival servers. This plugin is a fork of [LeeesBungeeQueue](https://github.com/XeraPlugins/LeeesBungeeQueue), which is very custom and does lack many features. This fork aims at providing more features and a more stable queue system.
-Please note that you cannot use PistonQueue for a hub server at the moment. This is designed more for survival servers or servers that have one world and cannot split up like a Minecraft Server Network.
+# PistonQueue
 
-Please note this plugin was **not** created by developers of 2b2t.org, and we do not own 2b2t.org we are simply making a queue plugin for anarchy servers and survival servers.
+A powerful and flexible queue system for Minecraft proxy servers, designed for anarchy servers, survival servers, and any server that needs to manage player flow.
 
-## Setup
-We recommend to start setting up the plugin with the Proxy: https://github.com/AlexProgrammerDE/PistonQueue/wiki/Setting-up-your-Proxy 
+## Features
+
+- **Multi-proxy support** - Works with both BungeeCord and Velocity
+- **Priority queues** - Configure multiple queue types (Regular, Priority, Veteran, etc.) with different speeds
+- **Queue groups** - Route players to different target servers based on configuration
+- **Shadow bans** - Silently punish players without them knowing (loop in queue, reduced chance, or kick)
+- **Crash recovery** - Automatically re-queue players if the target server crashes
+- **PlaceholderAPI support** - Display queue information anywhere on your server
+- **PistonMOTD integration** - Show queue stats in your server list
+- **Customizable messages** - Full control over all player-facing text
+- **Tab list integration** - Show queue position in the player list header/footer
+
+## Quick Start
+
+1. **[Installation](Installation)** - Set up PistonQueue on your proxy and queue server
+2. **[Configuration](Configuration)** - Customize the plugin to your needs
+3. **[Commands & Permissions](Commands-and-Permissions)** - Learn the available commands
+
+## Requirements
+
+| Component | Requirement |
+|-----------|-------------|
+| Proxy | BungeeCord or Velocity |
+| Queue Server | Spigot/Paper 1.8+ |
+| Java | 17 or higher |
+
+## Downloads
+
+- [Modrinth](https://modrinth.com/plugin/pistonqueue)
+- [SpigotMC](https://www.spigotmc.org/resources/83541/)
+- [GitHub Releases](https://github.com/AlexProgrammerDE/PistonQueue/releases/)
 
 ## Support
-Our discord support server:
 
 [![PistonDev Discord](https://discord.com/api/guilds/739784741124833301/widget.png?style=banner2)](https://discord.gg/CDrcxzH)
 
 ## Gallery
-### Tablist
-![](https://media.discordapp.net/attachments/561631290382876686/751536501405384895/unknown.png)
 
-### Server list queue information
+### Queue Position in Tab List
+![Tab list showing queue position](https://media.discordapp.net/attachments/561631290382876686/751536501405384895/unknown.png)
+
+### Server List Integration
 ![Server ping with version](https://github.com/AlexProgrammerDE/PistonQueue/raw/main/images/players.png)

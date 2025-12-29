@@ -1,6 +1,19 @@
-* [Home](https://github.com/AlexProgrammerDE/PistonQueue/wiki)
-* [Commands](https://github.com/AlexProgrammerDE/PistonQueue/wiki/Commands)
-* [Permissions](https://github.com/AlexProgrammerDE/PistonQueue/wiki/Permissions)
-* [Proxy setup](https://github.com/AlexProgrammerDE/PistonQueue/wiki/Setting-up-your-Proxy)
-* [Queue server](https://github.com/AlexProgrammerDE/PistonQueue/wiki/Setting-up-the-Queue-server)
-* [FAQ](https://github.com/AlexProgrammerDE/PistonQueue/wiki/FAQ)
+**PistonQueue**
+
+* [Home](Home)
+
+**Getting Started**
+
+* [Installation](Installation)
+* [Configuration](Configuration)
+* [Commands & Permissions](Commands-and-Permissions)
+
+**Help**
+
+* [FAQ & Troubleshooting](FAQ)
+
+**Links**
+
+* [Discord](https://discord.gg/CDrcxzH)
+* [GitHub](https://github.com/AlexProgrammerDE/PistonQueue)
+* [Modrinth](https://modrinth.com/plugin/pistonqueue)
